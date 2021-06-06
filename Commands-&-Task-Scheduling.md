@@ -32,8 +32,14 @@ User Model           : 67
    SAVE TS           : 2021-06-06 01:16:33
 ---- end ---
 ```
+The `(R)` and `(L)` signify Remote and Local [timestamps] so you can see if the record is in-sync.
+Additionally, the fields `SYNC TS` and `SAVE TS` refer to the Local time the record was last Synchronized and Last Saved, these two fields ideally should be the same.
 
+```
+   LST CHANGED (L)   : 2021-06-05 09:16:17
 
+   LST CHANGED (R)   : 2021-06-05 09:16:17
+```
 
 
 ## All Available Commands
